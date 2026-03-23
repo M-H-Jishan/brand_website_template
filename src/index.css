@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  color: #1c1917;
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #fce7f3;
+  color: #9d174d;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f5f5f4;
+}
+::-webkit-scrollbar-thumb {
+  background: #d6d3d1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a29e;
+}
+
+.font-serif {
+  font-family: 'Playfair Display', ui-serif, Georgia, serif;
+}
+
+.img-placeholder {
+  background: linear-gradient(135deg, #fce7f3 0%, #f5f5f4 50%, #e7e5e4 100%);
+}
+.img-placeholder-dark {
+  background: linear-gradient(135deg, #292524 0%, #44403c 50%, #57534e 100%);
+}
+.img-placeholder-hero {
+  background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 30%, #fbcfe8 60%, #f9a8d4 100%);
+}
+.img-placeholder-cat1 {
+  background: linear-gradient(135deg, #fce7f3 0%, #f9a8d4 100%);
+}
+.img-placeholder-cat2 {
+  background: linear-gradient(135deg, #ede9fe 0%, #c4b5fd 100%);
+}
+.img-placeholder-cat3 {
+  background: linear-gradient(135deg, #dbeafe 0%, #93c5fd 100%);
+}
+.img-placeholder-cat4 {
+  background: linear-gradient(135deg, #d1fae5 0%, #6ee7b7 100%);
+}
